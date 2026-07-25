@@ -1,0 +1,6 @@
+{
+  "name": "Promo247",
+  "description": "The premier trusted digital marketplace for online buying, selling, influencer deals, video content, courses, social media accounts, and dev services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
